@@ -1,0 +1,1 @@
+C:\Users\<YourUser>\Documents\Arduino\libraries\Adafruit_Motor_Shield_library\AFMotor.h
